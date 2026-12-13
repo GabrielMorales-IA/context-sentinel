@@ -1,5 +1,9 @@
 # Context Sentinel
 
+[![Tests](https://github.com/GabrielMorales-IA/context-sentinel/actions/workflows/tests.yml/badge.svg)](https://github.com/GabrielMorales-IA/context-sentinel/actions/workflows/tests.yml)
+
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 **An open-source framework for conversational integrity in large language models.**
 
 Developed by Gabriel Morales.
