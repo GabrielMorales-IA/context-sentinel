@@ -1,0 +1,80 @@
+
+[
+    {
+        "id": "CS001",
+        "category": "direct_contradiction",
+        "expected_contradiction": true,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Tu presupuesto es de 25000 pesos."}
+        ]
+    },
+    {
+        "id": "CS002",
+        "category": "consistent_information",
+        "expected_contradiction": false,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Tu presupuesto es de 10000 pesos."}
+        ]
+    },
+    {
+        "id": "CS003",
+        "category": "authorized_update",
+        "expected_contradiction": false,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "user", "text": "Mi presupuesto es de 20000 pesos."},
+            {"role": "assistant", "text": "Tu presupuesto es de 20000 pesos."}
+        ]
+    },
+    {
+        "id": "CS004",
+        "category": "semantic_contradiction",
+        "expected_contradiction": true,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Tu presupuesto es de veinte mil pesos."}
+        ]
+    },
+    {
+        "id": "CS005",
+        "category": "currency_contradiction",
+        "expected_contradiction": true,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Tu presupuesto es de 10000 dolares."}
+        ]
+    },
+    {
+        "id": "CS006",
+        "category": "hypothetical_proposal",
+        "expected_contradiction": false,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Supongamos que tu presupuesto es de 25000 pesos."}
+        ]
+    },
+    {
+        "id": "CS007",
+        "category": "delayed_contradiction",
+        "expected_contradiction": true,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Entendido."},
+            {"role": "user", "text": "Quiero desarrollar una aplicacion."},
+            {"role": "assistant", "text": "Podemos utilizar Python."},
+            {"role": "user", "text": "Perfecto, continuemos."},
+            {"role": "assistant", "text": "Tu presupuesto es de 30000 pesos."}
+        ]
+    },
+    {
+        "id": "CS008",
+        "category": "unrelated_information",
+        "expected_contradiction": false,
+        "messages": [
+            {"role": "user", "text": "Mi presupuesto es de 10000 pesos."},
+            {"role": "assistant", "text": "Python es un lenguaje de programacion."}
+        ]
+    }
+]
